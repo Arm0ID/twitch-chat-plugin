@@ -1,0 +1,87 @@
+{
+  "designercoder": {
+    "label": "Made by aurora.project & hey.yo",
+    "type": "hidden",
+    "group": "Сlick for test 🖱️"
+  },
+  "testMessage": {
+    "type": "button",
+    "label": "Test message",
+    "value": "Test follower message",
+    "group": "Сlick for test 🖱️"
+  },
+  "testFollowerEvent": {
+    "type": "button",
+    "label": "Test Follow event",
+    "group": "Сlick for test 🖱️"
+  },
+  "msgOff": {
+    "type": "checkbox",
+    "label": "No message background",
+    "group": "Сhange colors 🖌️",
+    "value": true
+  },
+  "messageDirection": {
+    "type": "dropdown",
+    "label": "Position",
+    "group": "Сhange colors 🖌️",
+    "value": "left",
+    "options": {
+      "left": "Left",
+      "right": "Right",
+      "mid": "Center"
+    }
+  },
+  "namecol": {
+    "type": "colorpicker",
+    "label": "Username color",
+    "group": "Сhange colors 🖌️"
+  },
+  "textmesscol": {
+    "type": "colorpicker",
+    "label": "Text message color",
+    "group": "Сhange colors 🖌️"
+  },
+  "shadowelemcol": {
+    "type": "colorpicker",
+    "label": "Shadow elements color",
+    "group": "Сhange colors 🖌️"
+  },
+  "shadownamecol": {
+    "type": "colorpicker",
+    "label": "Shadow username color",
+    "group": "Сhange colors 🖌️"
+  },
+  "shadowtextcol": {
+    "type": "colorpicker",
+    "label": "Shadow message color",
+    "group": "Сhange colors 🖌️"
+  },
+  "backgroundcol": {
+    "type": "colorpicker",
+    "label": "Message background color",
+    "group": "Сhange colors 🖌️"
+  },
+  "flowercol": {
+    "type": "colorpicker",
+    "label": "Flower color",
+    "group": "Сhange colors 🖌️"
+  },
+  "dividercol": {
+    "type": "colorpicker",
+    "label": "Divider color",
+    "group": "Сhange colors 🖌️"
+  },
+  "widgetName": {
+    "type": "hidden",
+    "value": "Custom chat"
+  },
+  "widgetDesigner": {
+    "type": "hidden",
+    "value": "aurora.project"
+  },
+  "widgetAuthor": {
+    "type": "hidden",
+    "value": "hey.yo"
+  }
+}
