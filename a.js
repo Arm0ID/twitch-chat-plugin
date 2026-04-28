@@ -87,6 +87,7 @@ let removeSelector, addition = 'append',
 let chatInactivityTimer = null;
 const CHAT_IDLE_MS = 3000;
 const CHAT_CONTAINER_SELECTOR = '.main-container';
+let chatHadActivity = ![];
 
 function setChatHidden(_0x6e5c50) {
     const _0x2e7b14 = $(CHAT_CONTAINER_SELECTOR);
@@ -95,10 +96,11 @@ function setChatHidden(_0x6e5c50) {
 }
 
 function markChatActivity() {
+    chatHadActivity = !![];
     setChatHidden(![]);
     if (chatInactivityTimer) clearTimeout(chatInactivityTimer);
     chatInactivityTimer = setTimeout(function () {
-        setChatHidden(!![]);
+        chatHadActivity && setChatHidden(!![]);
     }, CHAT_IDLE_MS);
 }
 window['addEventListener'](_0x273947(0x19d), function (_0x3ae73a) {
@@ -125,8 +127,6 @@ window['addEventListener'](_0x273947(0x19d), function (_0x3ae73a) {
         provider = _0x4a9edd[_0x5914a8(0x157)];
     }), removeSelector = _0x483a48(0x128) + (messagesLimit + 0x1) + ')';
 
-    // Если нет новых сообщений — скрыть через 3 секунды
-    markChatActivity();
 });
 const SUB_EVENTS = {
         'GIFT': 0x0,
